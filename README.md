@@ -46,9 +46,9 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
    chmod -R 755 .
    ```
 4. Put these in the same folder:
-   - the CONFIG files
    - the `DATAX` folder
    - `md_settings.txt`
+   - Above files received from MDwizard GUI
 5. Start the run. `RUNMD.py` needs no extra Python libraries:
    ```bash
    python RUNMD.py
