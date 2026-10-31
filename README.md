@@ -1,7 +1,6 @@
 # MDWizard
 
-MDWizard prepares and runs protein-ligand molecular dynamics (MD) simulations with OpenMM, and lets you
-view and analyse the results. It comes in three parts:
+
 
 | Part | Platform | Purpose |
 |---|---|---|
