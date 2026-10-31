@@ -1,8 +1,166 @@
-## Instruction
+# MDWizard
 
-1. Build the CONDA ENV with environment.yaml  ( conda env create -f environment.yaml )
-2. Make changes to run.sh so as to activate CONDA before calling analysis.py
-3. If in case its difficult, please mail at muzammil.kabier2@mail.dcu.ie for a tar.gz file which will work in one click or use the link ->
-4. The tar.gz should be extracted and run the RUNMD.py with python (no libraries required) and please keep the CONFIG files along side DATAX folder (contains sdf and pdb for complex topology) and md_settings.txt  ( contains params like REPLICATES and NS Duration)
-5. The DATAX folder is received as CONFIG from MDWizard software
-6. For MDwizard software GUI, use this link -> 
+MDWizard prepares and runs protein-ligand molecular dynamics (MD) simulations with OpenMM, and lets you
+view and analyse the results. It comes in three parts:
+
+| Part | Platform | Purpose |
+|---|---|---|
+| [Linux Runner](#1-linux-runner) | Linux | Runs the simulations prepared on another computer |
+| [Linux GUI](#2-mdwizard-gui-on-linux) | Linux | Prepare, view and analyse simulations |
+| [Windows GUI](#3-mdwizard-gui-on-windows) | Windows | Prepare, view and analyse simulations (installer) |
+
+## Contents
+
+- [1. Linux Runner](#1-linux-runner)
+- [2. MDWizard GUI on Linux](#2-mdwizard-gui-on-linux)
+- [3. MDWizard GUI on Windows](#3-mdwizard-gui-on-windows)
+- [Troubleshooting](#troubleshooting)
+- [Contact](#contact)
+
+---
+
+## 1. Linux Runner
+
+Use this when you prepare the configuration (CONFIG) on one computer and run the simulation (RUNNER) on another.
+
+### What you need
+
+- Linux x86_64 with a conda installation
+- An NVIDIA GPU and driver for CUDA (optional; the CPU also works, but is much slower)
+- The `DATAX` folder from MDWizard (the CONFIG), which holds the `.sdf` and `.pdb` files of the complex topology
+- `md_settings.txt`, which holds parameters such as `REPLICATES` and the `NS` duration
+
+### Option A: Build the environment yourself
+
+1. Create the conda environment:
+   ```bash
+   conda env create -f environment.yaml
+   ```
+2. Edit `run.sh` so it activates the environment before it calls `analysis.py`. Add these lines near the top
+   (replace `<env_name>` with the name from `environment.yaml`):
+   ```bash
+   source "$(conda info --base)/etc/profile.d/conda.sh"
+   conda activate <env_name>
+   ```
+3. Give permissions to all the files:
+   ```bash
+   chmod -R 755 .
+   ```
+4. Put these in the same folder:
+   - the CONFIG files
+   - the `DATAX` folder
+   - `md_settings.txt`
+5. Start the run. `RUNMD.py` needs no extra Python libraries:
+   ```bash
+   python RUNMD.py
+   ```
+
+### Option B: One-click package
+
+If the environment is difficult to build:
+
+1. Download the ready-made `.tar.gz` from **[LINK]**, or email muzammil.kabier2@mail.dcu.ie to ask for it.
+2. Extract it and give permissions:
+   ```bash
+   tar -xzf <file>.tar.gz
+   chmod -R 755 <extracted_folder>
+   ```
+3. Add the CONFIG files, the `DATAX` folder and `md_settings.txt` to the same folder.
+4. Run:
+   ```bash
+   python RUNMD.py
+   ```
+
+### Folder layout
+
+```
+runner/
+├── RUNMD.py
+├── run.sh
+├── analysis.py
+├── md_settings.txt
+└── DATAX/            # received from MDWizard as CONFIG (contains .sdf and .pdb files)
+```
+
+---
+
+## 2. MDWizard GUI on Linux
+
+### Requirements
+
+- Debian 12+ or Ubuntu 22.04+ (WSL2 with Ubuntu also works)
+- Python 3.10 or newer
+- A desktop session (X11, or Wayland with XWayland)
+
+### Installation
+
+1. Download MDWizard from **[LINK]** and extract it:
+   ```bash
+   tar -xzf MDWizard.tar.gz
+   cd MDWizard
+   ```
+2. Install the system libraries (once):
+   ```bash
+   sudo apt update
+   sudo apt install -y \
+     libgl1 libegl1 libopengl0 libglu1-mesa \
+     libxcb-cursor0 libxcb-xinerama0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 \
+     libxcb-randr0 libxcb-render-util0 libxcb-shape0 libxkbcommon-x11-0 \
+     libfontconfig1 libdbus-1-3 xwayland
+   ```
+3. Create a Python 3 virtual environment and install the requirements:
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+   ```
+4. Give permissions to all the files:
+   ```bash
+   chmod -R 755 .
+   ```
+
+### Run
+
+```bash
+source venv/bin/activate
+python launcher.py
+```
+
+On WSL2, or if the 3D view is blank, use software OpenGL:
+
+```bash
+LIBGL_ALWAYS_SOFTWARE=1 python launcher.py
+```
+
+### GPU (CUDA)
+
+- Install the NVIDIA driver. On WSL2, install it on the Windows side only.
+- In the app, open **MD Settings** and press **Check again**. "Usable on this computer: CUDA, CPU" means the
+  GPU will be used.
+- Messages like `Plugin not loaded ... HIP ... libhiprtc.so.6` are about AMD GPUs and can be ignored.
+
+---
+
+## 3. MDWizard GUI on Windows
+
+1. Download the installer from **[SourceForge](https://sourceforge.net/projects/mdwizard/)**.
+2. Run it and follow the steps. No extra setup is needed.
+
+---
+
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `Could not load the Qt platform plugin "xcb"` | `sudo apt install libxcb-cursor0` and the packages in step 2 of the Linux GUI |
+| `BadWindow (invalid Window parameter)` | Use `LIBGL_ALWAYS_SOFTWARE=1 python launcher.py`, or log in to an Xorg session |
+| `Permission denied` | `chmod -R 755 .` in the program folder |
+| CUDA "not detected" | Check `nvidia-smi` works, then press **Check again** in MD Settings |
+| `ModuleNotFoundError` | `pip install <module name>` inside the activated venv |
+
+---
+
+## Contact
+
+Questions, bug reports, or a copy of the one-click package: muzammil.kabier2@mail.dcu.ie
+
