@@ -5,8 +5,8 @@
 | Part | Platform | Purpose |
 |---|---|---|
 | [Linux Runner](#1-linux-runner) | Linux | Runs the simulations prepared on another computer |
-| [Linux GUI](#2-mdwizard-gui-on-linux) | Linux | Prepare, view and analyse simulations |
-| [Windows GUI](#3-mdwizard-gui-on-windows) | Windows | Prepare, view and analyse simulations (installer) |
+| [Linux GUI](#2-mdwizard-gui-on-linux) | Linux | GUI |
+| [Windows GUI](#3-mdwizard-gui-on-windows) | Windows | GUI |
 
 ## Contents
 
