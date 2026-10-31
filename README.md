@@ -36,7 +36,7 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
    conda env create -f environment.yaml
    ```
 2. Edit `run.sh` so it activates the environment before it calls `analysis.py`. Add these lines near the top
-   (replace `<env_name>` with the name from `environment.yaml`):
+   (replace `<env_name>` with the name from `environment.yaml` which is mdwizard_server):
    ```bash
    source "$(conda info --base)/etc/profile.d/conda.sh"
    conda activate <env_name>
