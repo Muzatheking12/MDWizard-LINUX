@@ -1,0 +1,27 @@
+name: mdwizard_server
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - openmm=8.5.2
+  - cuda-version=12.9
+  - openmmforcefields
+  - openff-toolkit
+  - openff-interchange
+  - openff-nagl
+  - openff-nagl-models
+  - ambertools
+  - pdbfixer
+  - mdtraj
+  - mdanalysis
+  - rdkit
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - pip
+  - pip:
+      - notebook
+      - plotly
+      - py3dmol
