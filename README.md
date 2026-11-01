@@ -57,7 +57,7 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
 
 If the environment is difficult to build:
 
-1. Download the ready-made `.tar.gz` from **[https://drive.google.com/file/d/1TRLl9VFMLovmTDkkLxPPT9TX43scZpAz/view?usp=drive_link]**, or email muzammil.kabier2@mail.dcu.ie to ask for it.
+1. Download the ready-made `.tar.gz` from **[https://drive.google.com/file/d/1XGa2g_dtYMMf_NoptklQkPHX-hYwPwmf/view?usp=drive_link]**, or email muzammil.kabier2@mail.dcu.ie to ask for it.
 2. Extract it and give permissions:
    ```bash
    tar -xzf <file>.tar.gz
@@ -91,7 +91,7 @@ runner/
 
 ### Installation
 
-1. Download MDWizard from **[https://drive.google.com/file/d/14JX67smf1JXaj2ctXwdLymPVBEEYGZ6b/view?usp=drive_link]** and extract it:
+1. Download MDWizard from **[https://drive.google.com/file/d/1BAuFepV57R9CAYBGVqc6UUaWTu1_W9YO/view?usp=drive_link]** and extract it:
    ```bash
    tar -xzf MDWizard.tar.gz
    cd MDWizard
