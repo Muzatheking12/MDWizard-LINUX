@@ -1,5 +1,5 @@
 TOTALFRAMES = 1000
-INPUT_NS = 0.02
+INPUT_NS = 100
 INPUT_Timestep = 2
 TEMPERATURE = 310
 cofactor_charge = nagl
@@ -21,7 +21,7 @@ negative_ion = Cl-
 heating_step = 10
 heating_interval = 2500
 minimization_step = 25000
-PBC = cubic
+PBC = truncated_octahedron
 scoring_function = ad4_scoring
 docking_function = vina
 docking_num_modes = 9
