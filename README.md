@@ -26,8 +26,8 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
 
 - Linux x86_64 with a conda installation
 - An NVIDIA GPU and driver for CUDA (optional; the CPU also works, but is much slower)
-- The `DATAX` folder from MDWizard (the CONFIG), which holds the `.sdf` and `.pdb` files of the complex topology
-- `md_settings.txt`, which holds parameters such as `REPLICATES` and the `NS` duration
+- The `DATAX` folder from MDWizard (the CONFIG), which holds the `.sdf` and `.pdb` files of the complex topology and md_settings.txt
+
 
 ### Option A: Build the environment yourself
 
@@ -47,7 +47,6 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
    ```
 4. Put these in the same folder:
    - the `DATAX` folder
-   - `md_settings.txt`
    - Above files received from MDwizard GUI
 5. Start the run. `RUNMD.py` needs no extra Python libraries:
    ```bash
@@ -64,7 +63,7 @@ If the environment is difficult to build:
    tar -xzf <file>.tar.gz
    chmod -R 755 <extracted_folder>
    ```
-3. Add the CONFIG files, the `DATAX` folder and `md_settings.txt` to the same folder.
+3. Add the CONFIG files, the `DATAX` folder to the same folder.
 4. Run:
    ```bash
    python RUNMD.py
@@ -77,8 +76,7 @@ runner/
 ├── RUNMD.py
 ├── run.sh
 ├── analysis.py
-├── md_settings.txt
-└── DATAX/            # received from MDWizard as CONFIG (contains .sdf and .pdb files)
+└── DATAX/            # received from MDWizard as CONFIG (contains .sdf and .pdb files, md_settings.txt)
 ```
 
 ---
