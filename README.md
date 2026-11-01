@@ -63,7 +63,7 @@ If the environment is difficult to build:
    tar -xzf <file>.tar.gz
    chmod -R 755 <extracted_folder>
    ```
-3. Add the CONFIG files, the `DATAX` folder to the same folder.
+3. Add the CONFIG files, which is the `DATAX` folder to the same folder.
 4. Run:
    ```bash
    python RUNMD.py
