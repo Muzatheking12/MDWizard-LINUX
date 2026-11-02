@@ -4,30 +4,33 @@
 # per replicate (1 .. REPLICATES). Each replicate runs in its own Python process
 # and works in its own folder <PDBFOLDER>/replicate_<N>/.
 
+conda init
+conda activate mdwizard_server 
+
 REPLICATES="${1:?Usage: run.sh <REPLICATES> <PDBFOLDER>}"
 PDBFOLDER="${2:?Usage: run.sh <REPLICATES> <PDBFOLDER>}"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 FD_DIR="$SCRIPT_DIR/FD"
 
-if [ ! -f "$FD_DIR/bin/activate" ]; then
-    echo "ERROR: $FD_DIR/bin/activate not found. Edit FD_DIR in this script." >&2
-    exit 1
-fi
+# if [ ! -f "$FD_DIR/bin/activate" ]; then
+#     echo "ERROR: $FD_DIR/bin/activate not found. Edit FD_DIR in this script." >&2
+#     exit 1
+# fi
 
 if [ ! -d "$SCRIPT_DIR/$PDBFOLDER" ]; then
     echo "ERROR: folder $SCRIPT_DIR/$PDBFOLDER not found." >&2
     exit 1
 fi
 
-source "$FD_DIR/bin/activate"
-cd "$SCRIPT_DIR"
+# source "$FD_DIR/bin/activate"
+# cd "$SCRIPT_DIR"
 
 # OpenMM (pip build) looks for its platform plugins in a default folder that
 # does not exist here, so point it at the plugin folder inside FD. Without
 # this only the very slow "Reference" platform is available.
-export OPENMM_PLUGIN_DIR="${OPENMM_PLUGIN_DIR:-$FD_DIR/lib}"
-echo "OPENMM_PLUGIN_DIR=$OPENMM_PLUGIN_DIR"
+# export OPENMM_PLUGIN_DIR="${OPENMM_PLUGIN_DIR:-$FD_DIR/lib}"
+# echo "OPENMM_PLUGIN_DIR=$OPENMM_PLUGIN_DIR"
 
 # PARALLEL_REPLICATES=1 (set by RUNMD.py when PARALLEL = true in md_settings.txt)
 # starts all replicates of this folder at the same time; otherwise they run one
