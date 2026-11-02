@@ -161,3 +161,10 @@ LIBGL_ALWAYS_SOFTWARE=1 python launcher.py
 
 Questions, bug reports, or a copy of the one-click package: muzammil.kabier2@mail.dcu.ie
 
+## Authors
+
+- Muzammil Kabier: muzammil.kabier2@mail.dcu.ie
+- Anthony Chubb: anthony.chubb@dcu.ie
+- Darren Fayne: darren.p.fayne@dcu.ie
+
+
