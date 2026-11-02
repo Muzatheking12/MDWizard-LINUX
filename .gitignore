@@ -1,3 +1,6 @@
 FD/
 __pycache__/
-*.pyc
+./MDwizard/__pycache__/
+./*.pyc
+./.git/
+./archive/

@@ -1,0 +1,14 @@
+{
+  "base_seed": 1303469267,
+  "heating": 1303469267,
+  "npt_equilibration": 1303469268,
+  "production": 1303469269,
+  "npt_unrestrained": 1303469270,
+  "restraint_k_kj_mol_nm2": 1000.0,
+  "restrained_stages": [
+    "heating",
+    "npt_equilibration"
+  ],
+  "npt_unrestrained_steps": 25000,
+  "npt_steps": 50000
+}

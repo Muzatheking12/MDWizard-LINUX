@@ -1,0 +1,341 @@
+
+================================================================================
+RUN STARTED 2026-11-02 15:26:49
+================================================================================
+FAD cofactor found
+MD SIMULATION TIMESCALE 100.0 ns
+MD SIMULATION TIMESCALE 0.002 ps
+MD SIMULATION TOTAL STEPS 50000000
+MD SIMULATION TRAJECTORY INTERVAL 50000
+MD SIMULATION ACTUAL FRAMES TO BE WRITTEN 1000
+NPT EQUILIBRATION 50000 steps = 100.0 ps
+POSITION RESTRAINTS 1000.0 kJ/mol/nm^2 on heating + restrained NPT ; unrestrained NPT: 25000 steps
+/home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/ligand.sdf
+/home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/complex.pdb
+Saving configuration to: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/config/simulation_config.yaml
+
+=== Simulation Configuration ===
+
+
+COFACTOR:
+  cofactor_charge_method: nagl
+  cofactor_sdfs: {'FAD': '/home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/cofactor/FAD.sdf'}
+
+EMIN:
+  emin_heating_interval: 2500
+  emin_heating_step: 10
+  emin_max_energy_kj_mol: 100000
+  emin_max_force_kj_mol_nm: 50000
+  emin_steps: 25000
+  emin_target_temp: 310
+  emin_tolerance: 5 * kilojoule_per_mole / nanometer
+
+EXPORT:
+  export_prmtop: False
+
+FF:
+  ff_protein: amber19-all.xml
+  ff_protein_openff: ff14sb_off_impropers_0.0.3.offxml
+  ff_small_molecule_openff: openff-2.0.0.offxml
+  ff_water: amber19/tip3pfb.xml
+
+INTEGRATOR:
+  integrator_friction: 1.0
+  integrator_temperature: 310
+  integrator_timestep: 0.002
+
+MD:
+  md_anisotropic: False
+  md_barostat_freq: 25
+  md_harmonic_restraint: False
+  md_load_state: True
+  md_npt: True
+  md_pressure: 1.0
+  md_restrained_residues: []
+  md_save_interval: 50000
+  md_steps: 50000000
+
+MMPBSA:
+  mmpbsa: False
+  mmpbsa_endframe: 100
+  mmpbsa_interval: 10
+  mmpbsa_startframe: 1
+
+MONITOR:
+  monitor_energy_threshold: 100.0
+  monitor_temp_threshold: 2.0
+  monitor_window: 10
+
+PATH:
+  path_amber_complex: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/amber/amber_complex.prmtop
+  path_amber_ligand: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/amber/amber_ligand.prmtop
+  path_amber_receptor: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/amber/amber_receptor.prmtop
+  path_amber_solvated: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/amber/amber_complex_solvated.prmtop
+  path_base: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles
+  path_emin_state: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/emin/emin.xml
+  path_emin_structure: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/emin/emin.pdb
+  path_ligand: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/ligand.sdf
+  path_md_checkpoint: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/md/md_checkpoint_id_0.chk
+  path_md_image: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/md/md_final_trajectory_id_0.dcd
+  path_md_log: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/md/md_id_0.log
+  path_md_state: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/md/md_state_id_0.xml
+  path_md_trajectory: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/md/md_raw_trajectory_id_0.dcd
+  path_mmpbsa_in: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/mmpbsa/mmpbsa.in
+  path_mmpbsa_results: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/mmpbsa/FINAL_RESULTS_MMPBSA.dat
+  path_molviewer_html: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/molecule_viewer.html
+  path_openff_interchange: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openff_interchange.pdb
+  path_openff_topology: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openff_topology.json
+  path_openmm_system: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openmm_system.xml
+  path_openmm_system_amber_export: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openmm_system_amber_export.xml
+  path_openmm_topology: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openmm_topology.pkl
+  path_protein: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/complex.pdb
+  path_protein_solvated: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/system_solvated.pdb
+  path_rmsd_ligand_output: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/analysis_rmsd_ligand.pkl
+  path_rmsd_ligand_output_text: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/analysis_rmsd_ligand.txt
+  path_rmsd_output: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/analysis_rmsd.pkl
+  path_rmsd_output_text: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/analysis_rmsd.txt
+  path_rmsd_rmsf_html: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/rmsd_rmsf_analysis.html
+  path_rmsf_output: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/analysis_rmsf.log
+  path_rmsf_output_text: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/analysis/analysis_rmsf.txt
+
+PLATFORM:
+  platform_name: CUDA
+  platform_precision: mixed
+
+RMSD:
+  rmsd_ligand_selection: resname LIG
+  rmsd_selection: protein and name CA
+
+RMSF:
+  rmsf_selection: protein and name CA
+
+SOLV:
+  solv_box_buffer: 1.0
+  solv_box_shape: cubic
+  solv_ionic_strength: 0.15
+  solv_model: tip3p
+  solv_negative_ion: Cl-
+  solv_pH: 7.4
+  solv_positive_ion: Na+
+  solv_triclinic_alpha: 90.0
+  solv_triclinic_beta: 90.0
+  solv_triclinic_gamma: 90.0
+
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:152] - RANDOM SEEDS: base=1965186478  heating=1965186478  npt=1965186479  production=1965186480
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:167] - --------------------------------------------------------------------------------
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:168] -  MDwizard Simulation
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:169] - MDwizard Perform MD Simulation of Protein(AMBER) + Ligand(OpenFF) with Explicit Water Solvation
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:172] - MDwizard is heavily inspired by UNOMD, OPENMM and OPENFF
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:173] - MDwizard Version: 1.0.0 
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:174] - Author: Muzammil Kabier
+2026-11-02 15:26:52 - INFO - [MDwizard.main.quickrun:175] - --------------------------------------------------------------------------------
+2026-11-02 15:26:52 - INFO - [MDwizard.main.run_solvation:341] - ========================================================
+2026-11-02 15:26:52 - INFO - [MDwizard.main.run_solvation:342] - SOLVATION
+2026-11-02 15:26:52 - INFO - [MDwizard.main.run_solvation:343] - ========================================================
+2026-11-02 15:26:52 - INFO - [MDwizard.main.run_solvation:345] - Loading PDB file & adding missing hydrogens...
+2026-11-02 15:26:52 - INFO - [MDwizard.main.run_solvation:355] - Found 3 missing heavy atom(s) (including any real gaps to fill)
+2026-11-02 15:26:52 - INFO - [MDwizard.main.run_solvation:367] - Adding missing hydrogens...
+2026-11-02 15:26:57 - INFO - [MDwizard.main.run_solvation:331] - Removed 1 cofactor residue(s) (86 atoms) prior to solvation: ['FAD']
+2026-11-02 15:26:57 - INFO - [MDwizard.main.run_solvation:403] - Periodic box shape requested: 'cubic'
+2026-11-02 15:26:57 - INFO - [MDwizard.main.run_solvation:424] - Water Box Dimensions (nanometers):
+2026-11-02 15:26:57 - INFO - [MDwizard.main.run_solvation:425] - Width (X-axis): 8.541089193492086
+2026-11-02 15:26:57 - INFO - [MDwizard.main.run_solvation:426] - Height (Y-axis): 8.541089193492086
+2026-11-02 15:26:57 - INFO - [MDwizard.main.run_solvation:427] - Depth (Z-axis): 8.541089193492086
+2026-11-02 15:26:57 - INFO - [MDwizard.main.run_solvation:435] - Adding Water and IONS.........
+2026-11-02 15:27:02 - INFO - [MDwizard.main.run_solvation:309] - Recorded 0 pre-existing (crystallographic) water residue(s) as protected from later clash-removal -> /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/system_solvated.protected_waters.json
+2026-11-02 15:27:02 - INFO - [MDwizard.main.run_solvation:533] - Saved solvated structure to: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/system_solvated.pdb
+2026-11-02 15:27:02 - INFO - [MDwizard.utils.fileparser:41] - Function 'add_water' took 10.2974 seconds to execute
+2026-11-02 15:27:02 - INFO - [MDwizard.main.run_forcefield_parameterization:967] - ========================================================
+2026-11-02 15:27:02 - INFO - [MDwizard.main.run_forcefield_parameterization:968] - Forcefield Parameterization (fast path: amber + SMIRNOFF-ligand-only)
+2026-11-02 15:27:02 - INFO - [MDwizard.main.run_forcefield_parameterization:969] - ========================================================
+2026-11-02 15:27:43 - INFO - [MDwizard.utils.cofactor_util:215] - Loading cofactor FAD from /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/cofactor/FAD.sdf (charge_method=nagl)
+2026-11-02 15:27:43 - INFO - [MDwizard.utils.cofactor_util:130] - Resolved charge_method 'nagl' -> NAGL model '/home/ant/miniconda3/envs/mdwizard_server/lib/python3.11/site-packages/openff/nagl_models/models/am1bcc/openff-gnn-am1bcc-1.0.0.pt'
+2026-11-02 15:27:43 - INFO - [MDwizard.utils.cofactor_util:183] - Assigning nagl charges...
+2026-11-02 15:27:44 - INFO - [openff.nagl.nn._models:294] - Could not find property in lookup table: 'Could not find property value for molecule with InChI InChI=1/C27H33N9O15P2/c1-10-3-12-13(4-11(10)2)35(24-18(32-12)25(42)34-27(43)33-24)5-14(37)19(39)15(38)6-48-52(44,45)51-53(46,47)49-7-16-20(40)21(41)26(50-16)36-9-31-17-22(28)29-8-30-23(17)36/h3-4,8-9,14-16,19-21,26,37-41H,5-7H2,1-2H3,(H,44,45)(H,46,47)(H2,28,29,30)(H,34,42,43)/t14-,15+,16+,19-,20+,21+,26+/m0/s1/f/h34,44,46H,28H2'
+2026-11-02 15:27:44 - INFO - [MDwizard.utils.cofactor_util:185] - Charge assignment took 1.02 s
+2026-11-02 15:27:44 - INFO - [MDwizard.utils.cofactor_util:192] - Loaded cofactor from /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/cofactor/FAD.sdf: 86 atoms, net charge = 0.0 elementary_charge, charge method = nagl
+2026-11-02 15:27:44 - INFO - [MDwizard.main.run_forcefield_parameterization:1007] - Loaded 1 cofactor(s) to re-add: ['FAD']
+2026-11-02 15:27:44 - INFO - [MDwizard.main.run_forcefield_parameterization:455] - Loaded 0 protected (crystallographic) water residue key(s) from /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/system_solvated.protected_waters.json
+2026-11-02 15:27:45 - INFO - [MDwizard.main.run_forcefield_parameterization:525] - Clash removal: checked 16602 water molecule(s), removed 0 atom(s) clashing with the ligand (radius=0.25 nm) -- ions are never touched by this step
+2026-11-02 15:27:45 - INFO - [MDwizard.main.run_forcefield_parameterization:620] - Water-water self-clash scrub (O...O only): found 0 clashing water-water oxygen pair(s) below 0.2 nm, removed 0 water molecule(s) to resolve them
+2026-11-02 15:27:45 - INFO - [MDwizard.main.run_forcefield_parameterization:940] - Parameterizing protein/water/ions with OpenMM ForceField (amber19-all.xml, amber19/tip3pfb.xml), constraints=HBonds, rigidWater=True
+2026-11-02 15:27:48 - INFO - [MDwizard.main.run_forcefield_parameterization:956] - Protein/water/ions parameterized: 57854 atoms
+2026-11-02 15:27:48 - INFO - [MDwizard.utils.fileparser:41] - Function 'build_protein_water_system' took 2.5899 seconds to execute
+2026-11-02 15:27:48 - INFO - [MDwizard.main.run_forcefield_parameterization:904] - Parameterizing ligand with SMIRNOFF force field: openff-2.0.0.offxml
+2026-11-02 15:27:48 - INFO - [MDwizard.main.run_forcefield_parameterization:889] - Loading SMIRNOFF force field (first use this run): openff-2.0.0.offxml
+2026-11-02 15:27:48 - INFO - [openff.toolkit.typing.engines.smirnoff.parameters:2770] - Attempting to up-convert vdW section from 0.3 to 0.4
+2026-11-02 15:27:48 - INFO - [openff.toolkit.typing.engines.smirnoff.parameters:2779] - Successfully up-converted vdW section from 0.3 to 0.4. `method="cutoff"` is now split into `periodic_method="cutoff"` and `nonperiodic_method="no-cutoff"`.
+2026-11-02 15:27:48 - INFO - [openff.toolkit.typing.engines.smirnoff.parameters:2964] - Attempting to up-convert Electrostatics section from 0.3 to 0.4
+2026-11-02 15:27:48 - INFO - [openff.toolkit.typing.engines.smirnoff.parameters:2972] - Successfully up-converted Electrostatics section from 0.3 to 0.4. `method="PME"` is now split into `periodic_potential="Ewald3D-ConductingBoundary"`, `nonperiodic_potential="Coulomb"`, and `exception_potential="Coulomb"`.
+/home/ant/miniconda3/envs/mdwizard_server/lib/python3.11/site-packages/openff/interchange/components/interchange.py:1119: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  if isinstance(obj, functools._lru_cache_wrapper) and obj.__module__.startswith("openff.interchange"):
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 0
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 1
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 2
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 3
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 4
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 5
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 6
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 7
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 8
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 9
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 10
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 11
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 12
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 13
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 14
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 15
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 16
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 17
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 18
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 19
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 20
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 21
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 22
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 23
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 24
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 25
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 26
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 27
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 28
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 29
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 30
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 31
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 32
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 33
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 34
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 35
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 36
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 37
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 38
+2026-11-02 15:27:48 - INFO - [MDwizard.main.run_forcefield_parameterization:912] - Ligand parameterized: 39 atoms
+2026-11-02 15:27:48 - INFO - [MDwizard.utils.fileparser:41] - Function 'parameterize_ligand_smirnoff' took 0.3283 seconds to execute
+2026-11-02 15:27:48 - INFO - [MDwizard.main.run_forcefield_parameterization:904] - Parameterizing ligand with SMIRNOFF force field: openff-2.0.0.offxml
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 0
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 1
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 2
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 3
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 4
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 5
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 6
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 7
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 8
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 9
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 10
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 11
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 12
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 13
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 14
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 15
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 16
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 17
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 18
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 19
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 20
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 21
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 22
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 23
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 24
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 25
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 26
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 27
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 28
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 29
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 30
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 31
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 32
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 33
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 34
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 35
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 36
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 37
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 38
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 39
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 40
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 41
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 42
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 43
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 44
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 45
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 46
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 47
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 48
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 49
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 50
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 51
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 52
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 53
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 54
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 55
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 56
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 57
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 58
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 59
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 60
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 61
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 62
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 63
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 64
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 65
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 66
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 67
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 68
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 69
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 70
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 71
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 72
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 73
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 74
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 75
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 76
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 77
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 78
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 79
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 80
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 81
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 82
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 83
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 84
+2026-11-02 15:27:48 - INFO - [openff.interchange.smirnoff._nonbonded:976] - Preset charges applied to atom index 85
+2026-11-02 15:27:48 - INFO - [MDwizard.main.run_forcefield_parameterization:912] - Ligand parameterized: 86 atoms
+2026-11-02 15:27:48 - INFO - [MDwizard.utils.fileparser:41] - Function 'parameterize_ligand_smirnoff' took 0.1593 seconds to execute
+2026-11-02 15:27:49 - INFO - [MDwizard.main.run_forcefield_parameterization:1102] - Cofactor FAD: 86 atoms parameterized and queued for merge
+2026-11-02 15:27:50 - INFO - [MDwizard.main.run_forcefield_parameterization:836] - Merged system: 57979 particles (0 virtual sites), 497 CMAP torsions, 53836 constraints
+2026-11-02 15:27:50 - INFO - [MDwizard.main.run_forcefield_parameterization:1108] - Merged system: 57979 total atoms across 3 segment(s) (protein/water/ion + ligand + cofactors)
+2026-11-02 15:27:50 - INFO - [MDwizard.main.run_forcefield_parameterization:1121] - Creating OpenMM System and Topology Files...
+2026-11-02 15:27:50 - INFO - [MDwizard.main.run_forcefield_parameterization:348] - _deduplicate_pdb_ids: renumbered 551 residue(s) to resolve (chain, residue, atom name) collisions that would otherwise cause OpenMM's PDB reader to silently merge/drop atoms on re-read (protein numbering is never touched by this -- only later-added water/ion/ligand/cofactor residues are ever eligible to be bumped).
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:854] - System Consistency Check:
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:855] - Number of particles in OpenMM System: 57979
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:856] - Number of particles in OpenMM Topology: 57979
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:857] - Number of particles in saved PDB: 57979
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:868] - Particle count is consistent across all representations
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:1159] - OpenMM System and Topology Files created successfully
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:1160] - Structure PDB: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openff_interchange.pdb
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:1161] - OpenMM Topology: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openmm_topology.pkl
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_forcefield_parameterization:1162] - OpenMM System: /home/ant/apps/MDWizard-LINUX/DATAX_2V5Z/replicate_1/inputfiles/output/prep/openmm_system.xml
+2026-11-02 15:27:53 - INFO - [MDwizard.utils.fileparser:41] - Function 'main' took 50.4580 seconds to execute
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_energy_minimization:151] - ========================================================
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_energy_minimization:152] - Energy Minimization
+2026-11-02 15:27:53 - INFO - [MDwizard.main.run_energy_minimization:153] - ========================================================
+2026-11-02 15:27:55 - INFO - [MDwizard.utils.simulation_util:187] - Position restraints: 2071 atoms (protein backbone N/CA/C/O + ligand/cofactor heavy atoms), k = 1000 kJ/mol/nm^2 (2.39 kcal/mol/A^2)
+2026-11-02 15:27:55 - INFO - [MDwizard.main.run_energy_minimization:168] - Minimisation + heating: RESTRAINED (k = 1000 kJ/mol/nm^2)
+Traceback (most recent call last):
+  File "/home/ant/apps/MDWizard-LINUX/analysis.py", line 362, in <module>
+    quickrun(
+  File "/home/ant/apps/MDWizard-LINUX/MDwizard/main/quickrun.py", line 181, in quickrun
+    run_energy_minimization.main(config)
+  File "/home/ant/apps/MDWizard-LINUX/MDwizard/utils/fileparser.py", line 38, in wrapper
+    result = func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ant/apps/MDWizard-LINUX/MDwizard/main/run_energy_minimization.py", line 173, in main
+    emin_simulation = simulation_util.setup_simulation(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ant/apps/MDWizard-LINUX/MDwizard/utils/simulation_util.py", line 85, in setup_simulation
+    platform = Platform.getPlatformByName(platform_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ant/miniconda3/envs/mdwizard_server/lib/python3.11/site-packages/openmm/openmm.py", line 19334, in getPlatformByName
+    return _openmm.Platform_getPlatformByName(name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+openmm.OpenMMException: There is no registered Platform called "CUDA"
+
+RUN ENDED 2026-11-02 15:27:55
