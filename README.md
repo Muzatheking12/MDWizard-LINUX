@@ -57,7 +57,7 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
 
 If the environment is difficult to build:
 
-1. Download the ready-made `.tar.gz` from **[https://drive.google.com/file/d/1XGa2g_dtYMMf_NoptklQkPHX-hYwPwmf/view?usp=drive_link]**, or email muzammil.kabier2@mail.dcu.ie to ask for it.
+1. Download the ready-made `.tar.gz` from **[https://drive.google.com/file/d/1myOm_jAb77ANBXHUv8APKb0kCqufoeOd/view?usp=sharing]**, or email muzammil.kabier2@mail.dcu.ie to ask for it.
 2. Extract it and give permissions:
    ```bash
    tar -xzf <file>.tar.gz
