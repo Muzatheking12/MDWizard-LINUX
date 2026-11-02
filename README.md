@@ -131,7 +131,7 @@ LIBGL_ALWAYS_SOFTWARE=1 python launcher.py
 
 ### GPU (CUDA)
 
-- Install the NVIDIA driver. On WSL2, install it on the Windows side only.
+- Install the NVIDIA driver. On WSL2, install it on the Windows side only. (if nvidia-smi doesnt work or CUDA is not available)
 - In the app, open **MD Settings** and press **Check again**. "Usable on this computer: CUDA, CPU" means the
   GPU will be used.
 - Messages like `Plugin not loaded ... HIP ... libhiprtc.so.6` are about AMD GPUs and can be ignored.
