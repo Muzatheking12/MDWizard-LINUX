@@ -1,7 +1,7 @@
 FD/
 __pycache__/
-./MDwizard/__pycache__/
-./*.pyc
-./.git/
-./archive/
-./DATAX_*/
+MDwizard/__pycache__/
+*.pyc
+.git/
+archive/
+DATAX_*/
