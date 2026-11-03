@@ -35,15 +35,13 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
    ```bash
    conda env create -f environment.yaml
    ```
-2. Edit `run.sh` so it activates the environment before it calls `analysis.py`. Add these lines near the top
-   (replace `<env_name>` with the name from `environment.yaml` which is mdwizard_server):
+2. Edit `run.sh` so it activates the environment before it calls `analysis.py`. Add this line near the top:
    ```bash
-   source "$(conda info --base)/etc/profile.d/conda.sh"
-   conda activate <env_name>
+   conda activate mdwizard_server
    ```
-3. Give permissions to all the files:
+3. Ensure execute permission to script (may already be set):
    ```bash
-   chmod -R 755 .
+   chmod u+x ./run.sh
    ```
 4. Put these in the same folder:
    - the `DATAX` folder

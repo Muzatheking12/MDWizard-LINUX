@@ -180,16 +180,15 @@ for item in os.listdir(mainpath):
 
 
 pathx = ""
-for i in os.listdir(cofactor_path):
-    if i.endswith(".sdf"):
-        pathx = os.path.join(cofactor_path, i)
-        base, ext = os.path.splitext(i)
-        print(base, "cofactor found")
-
-
 cofactor_dict = {}
-if os.path.exists(pathx):
-    cofactor_dict = {base: pathx}
+if os.path.exists(cofactor_path):
+    for i in os.listdir(cofactor_path):
+        if i.endswith(".sdf"):
+            pathx = os.path.join(cofactor_path, i)
+            base, ext = os.path.splitext(i)
+            print(base, "cofactor found")
+            if os.path.exists(pathx):
+                cofactor_dict = {base: pathx}
 
 
 def ns_to_steps(ns, timestep_ps):
