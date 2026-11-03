@@ -142,17 +142,17 @@ DEFAULT_CONFIG = {
 }
 
 def create_config(
-    protein_file: str = None,
-    ligand_file: str = None,
-    project_dir: str = None,
-    output_dir: str = None,
-    config_dir: str = None,
-    md_dir: str = None,
-    mmpbsa_dir: str = None,
-    amber_dir: str = None,
-    analysis_dir: str = None,
-    prep_dir: str = None,
-    emin_dir: str = None,
+    protein_file: Optional[Path] = None,
+    ligand_file: Optional[Path] = None,
+    project_dir: Optional[Path] = None,
+    output_dir: Optional[Path] = None,
+    config_dir: Optional[Path] = None,
+    md_dir: Optional[Path] = None,
+    mmpbsa_dir: Optional[Path] = None,
+    amber_dir: Optional[Path] = None,
+    analysis_dir: Optional[Path] = None,
+    prep_dir: Optional[Path] = None,
+    emin_dir: Optional[Path] = None,
     save_config_as: str = "simulation_config.yaml",
     **params
 ) -> Dict[str, Any]:
@@ -274,17 +274,24 @@ def create_config(
         ... )
     """
     # Convert paths to absolute paths
+    project_dir = Path(project_dir).absolute() if project_dir else None
+    if protein_file:
+        protein_file = Path(protein_file).absolute()
 
-    protein_file = Path(protein_file).absolute()
-    project_dir = Path(project_dir).absolute() if project_dir else Path(protein_file).parent.absolute()
+    # set project_dir to the parent directory of protein_file if not provided, else cwd
+    if not project_dir:
+        if protein_file:
+            project_dir = Path(protein_file).parent.absolute()
+        else:
+            project_dir = Path.cwd().absolute()  # fallback to current working directory
+
     project_root = Path(__file__).parent.parent.parent.parent.absolute()
     log_dir = project_root / "logs"
-    
     
     if ligand_file:
         ligand_file = Path(ligand_file).absolute()
     
-    # Set up directories
+    # Set up directories [project_dir is guaranteed to be set by now]
     config_dir = Path(config_dir).absolute() if config_dir else project_dir / "config"
     output_dir = Path(output_dir).absolute() if output_dir else project_dir / "output"
     md_dir = Path(md_dir).absolute() if md_dir else project_dir / "output/md"
@@ -295,6 +302,7 @@ def create_config(
     emin_dir = Path(emin_dir).absolute() if emin_dir else project_dir / "output/emin"
     
     # Validate paths
+    assert protein_file is not None
     if not protein_file.exists():
         print(f"Protein file not found: {protein_file}. Upload protein file to folder")
     if ligand_file and not ligand_file.exists():
