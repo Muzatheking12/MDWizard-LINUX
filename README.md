@@ -89,7 +89,7 @@ runner/
 
 ### Installation
 
-1. Download MDWizard from **[https://drive.google.com/file/d/1BAuFepV57R9CAYBGVqc6UUaWTu1_W9YO/view?usp=drive_link]** and extract it:
+1. Download MDWizard from **[https://drive.google.com/file/d/1ENWS33qldsAJCA33rHZm8uNf-UrJL5jM/view?usp=drive_link]** and extract it:
    ```bash
    tar -xzf MDWizard.tar.gz
    cd MDWizard
