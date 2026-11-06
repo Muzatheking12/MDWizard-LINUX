@@ -1,7 +1,9 @@
 FD/
 __pycache__/
 MDwizard/__pycache__/
+MDwizard/utils/__pycache__/
 *.pyc
 .git/
 archive/
 DATAX_*/
+xDATAX_*/
