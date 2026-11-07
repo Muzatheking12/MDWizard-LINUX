@@ -56,7 +56,7 @@ NOTE: You can rename the folder which has completed MD simulation to other name 
 
 If the environment is difficult to build:
 
-1. Download the ready-made `.tar.gz` from **[https://drive.google.com/file/d/1myOm_jAb77ANBXHUv8APKb0kCqufoeOd/view?usp=sharing]**, or email muzammil.kabier2@mail.dcu.ie to ask for it.
+1. Download the ready-made `.tar.gz` from **[https://drive.google.com/file/d/1UUP8ngVE0P2TifOgbPuv93LPMM26BmQR/view?usp=sharing]**, or email muzammil.kabier2@mail.dcu.ie to ask for it.
 2. Extract it and give permissions:
    ```bash
    tar -xzf <file>.tar.gz
