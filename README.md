@@ -50,6 +50,7 @@ Use this when you prepare the configuration (CONFIG) on one computer and run the
    ```bash
    python RUNMD.py
    ```
+NOTE: You can rename the folder which has completed MD simulation to other name by not including 'DATAX' in the folder name. 'DATAX' named folder is prefix recognized by the script, changing it will avoid unnecessary duplicate runs.
 
 ### Option B: One-click package
 
@@ -66,6 +67,8 @@ If the environment is difficult to build:
    ```bash
    python RUNMD.py
    ```
+
+NOTE: You can rename the folder which has completed MD simulation to other name by not including 'DATAX' in the folder name. 'DATAX' named folder is prefix recognized by the script, changing it will avoid unnecessary duplicate runs.
 
 ### Folder layout
 
